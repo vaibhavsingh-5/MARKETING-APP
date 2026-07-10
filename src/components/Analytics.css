@@ -1,0 +1,52 @@
+.analytics-container {
+    padding: 20px;
+    background-color: #f4f4f4;
+    border-radius: 10px;
+  }
+  
+  .title {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+  }
+  
+  .chart-card {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+    padding: 15px;
+  }
+  
+  .summary {
+    margin-top: 30px;
+    padding: 20px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+  }
+  
+  .metrics {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 20px;
+  }
+  
+  .metric {
+    text-align: center;
+    background: #e3f2fd;
+    padding: 15px;
+    border-radius: 10px;
+    width: 150px;
+  }
+  
+  .metric h3 {
+    margin: 0;
+    color: #007bff;
+  }
+  
+  .metric p {
+    font-size: 1.2em;
+    font-weight: bold;
+    color: #333;
+  }
+  
